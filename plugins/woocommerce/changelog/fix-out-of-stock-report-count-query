@@ -1,0 +1,3 @@
+Significance: Patch
+Type: Tweak
+Message: Avoid SQL syntax deprecated in MySQL 8 when counting products in the Out of stock report.
